@@ -1,4 +1,5 @@
 # It's Uket FE Wiki!
+> 본 개발 프로세스에 들어가기 전까지 규칙은 유연하게 변경될 수 있습니다.
 
 ## commit & PR prefix
 
