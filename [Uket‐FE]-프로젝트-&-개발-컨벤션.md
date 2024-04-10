@@ -1,7 +1,7 @@
 # It's Uket FE Wiki!
 > 본 개발 프로세스 전까지 규칙은 유연하게 변경될 수 있습니다. 과하거나 불편하다면 편하게 의견 주세요!
 
-## Tech Stack (추가 논의 필요)
+## Tech Stack
 역할 | 종류 | 근거(이유)
 -- | -- | --
 Core | TypeScript | JS는 타입 추론이 불가능 → 에러 탐색 & 픽스에서는 typescript가 우월
@@ -99,7 +99,7 @@ constants
 ## husky setting
 일부 에러를 잡아내지 못하는 현상 발생
 
-## directory structure(디렉토리 구조) (추가 논의 필요)
+## directory structure(디렉토리 구조)
 ```bash
 ├── src
 │   └── assets (이미지 등 에셋 폴더)
@@ -127,7 +127,7 @@ constants
 └── public
 ```
 
-## How to use Route? (추가 논의 필요)
+## How to use Route?
 react-router를 베이스로 하는 [generouted 라이브러리](https://github.com/oedotme/generouted)를 사용합니다.
 generouted는 기본적으로 file-base 라우팅을 지원합니다. react-router에서 일일히 Route를 정의해주는 것과 다르게 폴더를 생성하면 자동으로 route가 연결됩니다.
 이 외에 nested, dynamic routes, route group 등을 지원합니다.
