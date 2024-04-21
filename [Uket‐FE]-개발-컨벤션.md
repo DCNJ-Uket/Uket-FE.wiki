@@ -1,58 +1,12 @@
-# It's Uket FE Wiki!
-> 본 개발 프로세스 전까지 규칙은 유연하게 변경될 수 있습니다. 과하거나 불편하다면 편하게 의견 주세요!
-
-## Tech Stack
-| 역할 | 종류 |
-| -- | -- | 
-Core | TypeScript | 
-Framework | React | 
-Build | Vite + SWC | 
-State | Zustand |
-Router | react-router + generouted |
-styling | tailwindcss | 
-fetching | axios, tanstack query |
-formatting | eslint, prettier, husky |
-package manager | yarn |
-UI | shadcn |
-deploy | vercel |
-
-## Tech Stack 선정 근거
-> 경험을 해봤거나 경험을 하지 않았더라도 러닝커브가 높지 않음을 전제
-
-- **TypeScript**
-  - TS는 타입을 명시적으로 선언할 수 있기에 코드의 의도가 명확하게 보인다.
-  - 타입 관련 오류를 컴파일 시점에서 확인하여 런타임 오류를 줄일 수 있다. 
-  - 또한, 이러한 타입 선언을 통해 안정적인 서비스 개발이 가능하다.
-- **React(Vite + SWC)**
-  - React가 아닌 Vue, Angular, Svelte는 경험해보지 않았거나 익숙하지 않다.
-  - NextJS는 이미지 최적화, 파일 시스템 기반 라우팅, SSG, SSR 및 자동 Code Splitting, SEO 최적화 등의 좋은 DX를 제공하지만, 그만큼 상대적으로 높은 러닝커브가 있으며 서비스의 특성(티켓팅 서비스)을 고려했을 때 NextJS를 굳이 써야하는 이유를 발견하지 못했다. 
-    - 주된 이유는 러닝커브, NextJS를 접해보지 않았다면 2개월이라는 기간에 개발과 학습을 병행하기에는 어려움이 있다고 판단했다.
-    - 또한, 티켓팅 서비스이기에 SEO의 우선순위가 높지 않았다.
-- **Zustand**: 대부분의 상태 관리 라이브러리는 비슷하다고 생각했기에, "개발 친화적인가"가 선택 기준이었다. Recoil, Redux 등 다른 라이브러리를 사용해봤지만 Zustand가 더 직관적이고 러닝 커브도 높지 않았다.
-- **React-Router & Genrouted**
-  - React-Router는 일반적으로 많이 사용한다.
-  - 하지만, 개발자가 명시적으로 route를 선언해야 한다는 번거로움이 있다.
-  - 이를 해결하기 위해 file base routing을 제공하는 Genrouted를 도입했다. 이를 통해 route 설정의 번거로움을 줄일 수 있고 코드의 일관성을 높일 수 있다고 판단했다.
-- **tailwindcss**
-  - 가독성이 떨어지나, 컴포넌트 분리를 통해 충분히 개선할 수 있고 inline styling, 쉬운 반응형 디자인이라는 장점이 있다.
-  - css framework는 이번 프로젝트 규모와 특징에 크게 구애받지 않았기에 가장 익숙한 것을 선택했다.
-- **axios**
-  - 이번 프로젝트에는 사용자 유형에 따라 토큰을 사용하여 API 호출을 하는데, 중복되는 로직(토큰 처리)을 interceptor를 통해 줄일 수 있다.
-- **tanstack-query**
-  - 로딩 및 에러처리가 용이하다.
-  - 캐싱, 무한 스크롤, 쿼리 키를 이용한 관리 기능을 제공하여 서버 상태 관리의 간소화가 가능하다.
-- **shadcn**
-  - radix ui를 base로 하기에, 확장에 용이하다.(사용자 입맛에 따른 커스텀이 가능)
-  - 제공되는 컴포넌트 시스템을 사용함으로써, 개발 기간 단축이 가능하다.
-- **vercel**
-  - 직관적인 UI, 배포의 편의성이 높다.
+# 개발환경 및 컨벤션
+> 본 개발 프로세스 전까지 규칙은 유연하게 변경될 수 있습니다. 너무 과하거나 불편하다면 편하게 의견 주세요!
 
 ## commit & PR prefix
 prefix | description
 -- | --
 init | 프로젝트 생성 및 초기 설정
 feat | 새로운 기능 추가
-style | 디자인(css, 레이아웃)추가, 변경
+style | 디자인(css, 레이아웃)추가 및 변경
 fix | 버그, 오류 수정 및 변경된 기능 수정
 hotfix | 급하게 치명적인 버그를 고쳐야하는 경우
 refactor | 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변경, 최적화, 가독성 개선, 중복 최소화, 컴포넌트 분리 등
@@ -62,14 +16,14 @@ chore | 패키지 매니저 업데이트, 빌드 관련 ex) .gitignore, package.
 test | 테스트 코드 추가, 수정
 docs | README 수정
 
-## What type of Merge? (추가 논의 필요)
+## Type of Merge
 **squash & merge** 방식을 사용합니다.
 ### Why?
 일반 merge를 사용하면, 작업한 브랜치의 커밋 기록이 그대로 base 브랜치에 적용됩니다.
-squash & merge를 사용하면, 작업한 브랜치의 커밋 기록을 하나로 묶어서 base 브랜치에 적용되어, 커밋 기록을 깔끔하게 유지할 수 있습니다.
+반면 squash & merge는 작업한 브랜치의 커밋 기록을 하나로 묶어서 base 브랜치에 적용되어, 커밋 기록을 깔끔하게 유지할 수 있습니다.
 
 ## 브랜치 전략
-main ← dev ← [prefix]#이슈번호(merge 순서)
+`main ← dev ← [prefix]#이슈번호(merge 순서)`
 
 ## issue & PR Convention
 - 이슈 제목: `[prefix] 작업내용 요약`
@@ -127,7 +81,7 @@ constants
 ## husky setting
 일부 에러를 잡아내지 못하는 현상 발생
 
-## directory structure(디렉토리 구조)
+## directory structure
 ```bash
 ├── src
 │   └── assets (이미지 등 에셋 폴더)
@@ -154,12 +108,6 @@ constants
 │           └── _utils
 └── public
 ```
-
-## How to use Route?
-react-router를 베이스로 하는 [generouted 라이브러리](https://github.com/oedotme/generouted)를 사용합니다.
-generouted는 기본적으로 file-base 라우팅을 지원합니다. react-router에서 일일히 Route를 정의해주는 것과 다르게 폴더를 생성하면 자동으로 route가 연결됩니다.
-이 외에 nested, dynamic routes, route group 등을 지원합니다.
-> [NextJS Routing](https://nextjs.org/docs/app/building-your-application/routing)과 매우 유사합니다.
 
 ## development convention(개발 컨벤션)
 > e.g. 함수 export 방식 / 변수 명 camelCase, PascalCase / alias 설정 / type 분리 / 대문자 상수
