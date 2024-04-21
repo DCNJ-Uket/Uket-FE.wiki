@@ -16,6 +16,9 @@ package manager | yarn | Null
 UI | shadcn | 제공되는 컴포넌트를 사용함으로써 디자인 통일 & 개발 기간 단축 가능
 deploy | vercel | 뭐든 상관 없음
 
+## Stack 선정 근거
+- TypeScript: 타입추론과 에러 탐색 및 픽스에서는 TypeScript가 용이하다. 또한, 
+- React(Vite + SWC): 
 
 
 
