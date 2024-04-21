@@ -109,7 +109,7 @@ constants
 └── public
 ```
 
-## development convention(개발 컨벤션)
+## development convention
 > e.g. 함수 export 방식 / 변수 명 camelCase, PascalCase / alias 설정 / type 분리 / 대문자 상수
 > 
 1. 줄임말은 쓰지않는다. (ex. `event` => `e` 금지!)
