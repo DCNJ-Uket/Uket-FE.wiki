@@ -4,8 +4,8 @@
 ## Tech Stack
 역할 | 종류 | 근거(이유)
 -- | -- | --
-Core | TypeScript | JS는 타입 추론이 불가능 → 에러 탐색 & 픽스에서는 typescript가 우월
-Framework | React | FE 프레임워크 생태계 1위 & NextJS의 러닝 커브 이슈
+Core | TypeScript | 타입추론과 에러 탐색&픽스에서는 typescript가 용이하다.
+Framework | React | 모두 사용해본 경험이 있고 FE 프레임워크 생태계 1위 & NextJS의 러닝 커브 이슈
 Build | Vite + SWC | 빠른 빌드 속도 & babel 보다 빠른 SWC(컴파일러)
 State | Zustand, Redux, Recoil, Zotai, ... | Null
 Router | react-router + generouted |  익숙하게 사용할 수 있는 react-router & tanstack-router의 레퍼런스 부족 & generouted의 file-base 라우팅
