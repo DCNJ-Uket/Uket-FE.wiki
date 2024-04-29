@@ -89,6 +89,7 @@ constants
 │       ├── ui (shadcn에서 사용하는 폴더)
 │   ├── lib (shadcn에서 사용하는 폴더)
 │   └── utils (유틸 함수 폴더)
+│   └── constants (상수 폴더)
 │   └── store (전역 상태 관리 폴더)
 │   └── api (api 호출 함수 관련 폴더)
 │   └── hooks (커스텀 훅 폴더)
