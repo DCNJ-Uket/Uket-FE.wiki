@@ -1,6 +1,51 @@
 # 개발환경 및 컨벤션
 > 본 개발 프로세스 전까지 규칙은 유연하게 변경될 수 있습니다. 너무 과하거나 불편하다면 편하게 의견 주세요!
 
+## commitlint
+> [commitlint](https://commitlint.js.org/)란, 커밋 컨벤션을 강제화하는 일종의 툴입니다. 
+
+> 협업을 하는 경우 커밋 컨벤션을 정의해도 지키기 쉽지 않습니다. 이러한 커밋 컨벤션의 통일성을 더욱 확고하게 하기 위해서 도입합니다.
+
+Uket에서는 아래와 같은 구조의 커밋 메시지를 작성해야 합니다.
+```
+$ <type>: <subject>          -- 헤더
+  <BLANK>                    -- 빈줄
+  <body>                     -- 본문
+```
+- `<type>`은 commit prefix에 해당합니다. (e.g. feat, style, fix, ...)
+- `<subject>`는 해당 commit에서 중점적으로 수행한 작업 내용에 해당합니다. (e.g. OAuth 로그인 기능 추가)
+- `<BLANK>`는 빈 줄에 해당합니다.
+- `<body>`는 세부적인 작업 내용에 해당합니다.
+
+### 지켜야하는 commit rule
+1. 헤더를 작성 한 후, `<body>`를 작성하기 전 반드시 빈 줄을 추가해야 합니다(=Enter)
+2. `<type>`은 항상 소문자여야 하며, 반드시 작성해야 합니다.
+3. `<type>`에 작성할 수 있는 타입은 commit prefix와 동일합니다.(`feat, style, fix, refactor, merge, chore, test, docs`)
+4. `<subject>`는 빈 값일 수 없으며, `.`으로 끝나서는 안됩니다.
+
+### commit msg 예시
+```
+// 틀린 예시 ❌
+Feat: 로그인 기능 추가. // type은 항상 소문자로 시작해야 하며, subject는 .으로 끝나면 안됩니다.
+
+feat: 로그인 기능 추가. // subject는 .으로 끝나면 안됩니다.
+
+feat: // subject는 반드시 작성해야 합니다.
+
+로그인 기능 추가 // type은 반드시 작성해야 합니다.
+
+build: 빌드 테스트 // type에는 설정된 commit prefix만 올 수 있으며, body는 한 줄 띄어야 합니다.
+- OAuth 로그인 기능으로 변경
+```
+
+```
+// 올바른 예시 ✅
+feat: 로그인 기능 추가 
+
+feat: 로그인 기능 추가
+
+- OAuth 로그인 기능으로 변경
+```
 ## commit & PR prefix
 prefix | description
 -- | --
