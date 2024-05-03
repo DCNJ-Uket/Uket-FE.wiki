@@ -67,12 +67,14 @@ feat: 로그인 기능 추가
 ## 브랜치 전략
 **Git Flow**: `main ← dev ← prefix#이슈번호`
 
-브랜치 네이밍 컨벤션
+## 브랜치 네이밍 컨벤션
 `prefix/#이슈번호`
 - 네이밍 하는 데에 걸리는 비용 해소
 - 다만, 브랜치의 역할을 파악하기 위해서는 파악은 이슈로 가야함
+
+
 ## issue & PR Convention
-- 이슈 제목: `[prefix] 작업내용 요약`
+- 이슈 & PR 제목: `prefix: 작업내용`
 
 ```jsx
 // 이슈 컨벤션 깃허브에 저장할 컨벤션
@@ -214,14 +216,18 @@ function Calendar () {
 	)
 }
 ```
-15. 컴포넌트 `props` 지정 방식
+15. 컴포넌트 `props` 네이밍
+```ts
+interface CommentListItemProps {...} const CommentListItem = ({ id, author, loginId, createdAt, comment, isMyComment }: CommentListItemProps) => { ... }
+```
+
+16. 컴포넌트 `props` 지정 방식
 - 예시
-```jsx
+```ts
 interface CommentListItemProps{...}
 
-const CommentListItem = (props: CommentListItemProps) => {
-	const { id, author, loginId, createdAt, comment, isMyComment } = props;
+const CommentListItem = ({ id, author, loginId, createdAt, comment, isMyComment }: CommentListItemProps) => { ... }
 }
-
 ```
-16. image, svg등의 asset은 카멜케이스를 사용하여 네이밍합니다.(ex. `eraseCheck.svg`)
+
+17. image, svg등의 asset은 카멜케이스를 사용하여 네이밍합니다.(ex. `eraseCheck.svg`)
