@@ -47,19 +47,16 @@ feat: 로그인 기능 추가
 - OAuth 로그인 기능으로 변경
 ```
 ## commit & PR prefix
-prefix | description
--- | --
-init | 프로젝트 생성 및 초기 설정
-feat | 새로운 기능 추가
-style | 디자인(css, 레이아웃)추가 및 변경
-fix | 버그, 오류 수정 및 변경된 기능 수정
-hotfix | 급하게 치명적인 버그를 고쳐야하는 경우
-refactor | 기능의 변화가 아닌 코드 리팩터링 ex) 변수 이름 변경, 최적화, 가독성 개선, 중복 최소화, 컴포넌트 분리 등
-cleanup | 콘솔 로그 및 주석 삭제, 파일 삭제, 불필요한 함수 삭제, 코드 위치 변경
-merge | pull 과정 중 현재 commit과 자동병합이 일어날때 필수적으로 적어줘야하는 commit에 적어줌
-chore | 패키지 매니저 업데이트, 빌드 관련 ex) .gitignore, package.json 관련
-test | 테스트 코드 추가, 수정
-docs | README 수정
+| prefix   | description                                              |
+| -------- | -------------------------------------------------------- |
+| feat     | 새로운 기능 추가                                                |
+| style    | 디자인(css, 레이아웃)추가 및 변경                                    |
+| fix      | 버그, 오류 수정 및 변경된 기능 수정                                    |
+| refactor | 기능 추가에 해당되지 않는 코드 리팩토링                                   |
+| merge    | pull 과정 중 현재 commit과 자동병합이 일어날때 필수적으로 적어줘야하는 commit에 적어줌 |
+| chore    | 패키지 매니저 업데이트, 빌드 관련 등 자잘한 변경사항                           |
+| test     | 테스트 코드 추가, 수정                                            |
+| docs     | README 등 문서 수정                                           |
 
 ## Type of Merge
 **squash & merge** 방식을 사용합니다.
