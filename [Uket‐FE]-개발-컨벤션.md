@@ -65,8 +65,12 @@ feat: 로그인 기능 추가
 반면 squash & merge는 작업한 브랜치의 커밋 기록을 하나로 묶어서 base 브랜치에 적용되어, 커밋 기록을 깔끔하게 유지할 수 있습니다.
 
 ## 브랜치 전략
-`main ← dev ← [prefix]#이슈번호(merge 순서)`
+**Git Flow**: `main ← dev ← prefix#이슈번호`
 
+브랜치 네이밍 컨벤션
+`prefix/#이슈번호`
+- 네이밍 하는 데에 걸리는 비용 해소
+- 다만, 브랜치의 역할을 파악하기 위해서는 파악은 이슈로 가야함
 ## issue & PR Convention
 - 이슈 제목: `[prefix] 작업내용 요약`
 
