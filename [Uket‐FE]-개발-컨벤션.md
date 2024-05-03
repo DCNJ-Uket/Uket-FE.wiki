@@ -144,17 +144,9 @@ constants
 │   └── pages (라우트 폴더)
 │       ├── index.tsx
 │       ├── _components
-│       ├── _hooks
-│       ├── _constants
-│       ├── _types
-│       └── _utils
-│       ├── blog (예시 라우트)
-│           ├── index.tsx 
-│           ├── _components
-│           ├── _hooks
-│           ├── _constants
-│           ├── _types
-│           └── _utils
+│   └── blog (예시 라우트)
+│       ├── index.tsx  
+│       ├── _components (페이지에서 사용하는 컴포넌트)
 └── public
 ```
 
