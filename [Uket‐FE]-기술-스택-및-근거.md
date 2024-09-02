@@ -1,16 +1,16 @@
 ## Tech Stack
 | 역할 | 종류 |
 | -- | -- | 
-Core | TypeScript | 
-Framework | React | 
-Build | Vite | 
-Router | react-router |
+core | TypeScript | 
+web framework | React | 
+build | Vite | 
+router | react-router |
 styling | tailwindcss | 
 http | axios |
 server state | tanstack query |
 formatting | eslint, prettier, husky |
 package manager | pnpm |
-UI | shadcn |
+ui | shadcn |
 deploy | vercel |
 
 ## Tech Stack 선정 근거
