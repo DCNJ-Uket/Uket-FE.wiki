@@ -2,7 +2,7 @@
 | 역할 | 종류 |
 | -- | -- | 
 core | TypeScript | 
-web framework | React | 
+web framework | React, NextJS | 
 build | Vite | 
 router | react-router |
 styling | tailwindcss | 
@@ -20,10 +20,9 @@ deploy | vercel |
   - TS는 타입을 명시적으로 선언할 수 있기에 코드의 의도가 명확하게 보임
   - 타입 관련 오류를 컴파일 시점에서 확인하여 런타임 오류를 줄일 수 있음 
   - 타입 선언을 통해 안정적인 서비스 개발이 가능
-- **React(Vite + SWC)**
-  - NextJS는 이미지 최적화, 파일 시스템 기반 라우팅, SSG, SSR 및 자동 Code Splitting, SEO 최적화 등의 좋은 DX를 제공하지만, 그만큼 상대적으로 높은 러닝커브가 존재
-  - NextJS의 많은 장점에도 불구하고 빠른 개발을 하기에는 러닝커브로 인해 적합하지 않다고 판단
-  - 빠른 개발 측면에서 경험해보지 않은 Vue, Angular, Svelte는 제외
+- **React**
+  - 기존에는 이미지, 폰트 최적화, 파일 시스템 기반 라우팅, SSG, SSR 및 자동 Code Splitting, SEO 최적화 등의 좋은 DX를 제공하는 NextJS를 사용하여 사용자 서비스, 어드민 서비스를 모두 개발하려고 했으나, NextJS에는 상대적으로 높은 러닝커브가 존재
+  - 어드민 서비스는 사용자 서비스보다 개발 우선순위가 낮았기에 먼저 빠른 개발을 통해 검증해야 하는 사용자 서비스에 초점을 맞추어 React를 사용하고 추후 NextJS로 마이그레이션 하도록 결정
 - **React-Router & Genrouted**
   - 라우트는 일반적으로 많이 사용하는 react-router를 도입
   - react-router의 코드 기반 라우팅에서 자주 발생하는 휴먼 에러(라우팅 에러) 및 효율적인 라우트 관리를 위해  파일 베이스 기반인 generouted 라이브러리 도입
