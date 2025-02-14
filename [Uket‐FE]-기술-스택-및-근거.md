@@ -26,6 +26,7 @@ deploy | vercel |
 - **React-Router & Genrouted**
   - 라우트는 일반적으로 많이 사용하는 react-router를 도입
   - react-router의 코드 기반 라우팅에서 자주 발생하는 휴먼 에러(라우팅 에러) 및 효율적인 라우트 관리를 위해  파일 베이스 기반인 generouted 라이브러리 도입
+  - 파일 기반 라우터를 지원하는 Tanstack Router는 당시 참고할 만한 자료가 부족하고, 공식 문서가 불친절하다고 느낌
 - **tailwindcss**
   - 가독성이 떨어지나, 컴포넌트 분리를 통해 충분히 개선할 수 있고 inline styling, 쉬운 반응형 디자인 개발이라는 장점
   - 빠른 개발이 가능하고 가장 익숙하기에 도입
